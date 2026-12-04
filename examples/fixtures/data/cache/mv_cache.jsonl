@@ -1,0 +1,4 @@
+{"email": "hola@gimnasiofuerzanorte.example", "result": "ok", "checked": "2026-12-01"}
+{"email": "info@boxcentroroma.example", "result": "catch_all", "checked": "2026-12-01"}
+{"email": "pilatesluz@gmail.com", "result": "ok", "checked": "2026-12-01"}
+{"email": "socios@clubatleticolomas.example", "result": "invalid", "checked": "2026-12-01"}
